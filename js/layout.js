@@ -26,6 +26,14 @@ document.addEventListener("DOMContentLoaded", () => {
     document.title = pageTitles[currentPage];
   }
 
+  let favicon = document.querySelector("link[rel~='icon']");
+  if (!favicon) {
+    favicon = document.createElement("link");
+    favicon.rel = "icon";
+    document.head.appendChild(favicon);
+  }
+  favicon.href = "assets/exactitude-mark.jpeg";
+
   const headerHTML = `
     <header class="site-header">
       <div class="container navbar">
@@ -356,17 +364,6 @@ document.addEventListener("DOMContentLoaded", () => {
       waWrap.classList.remove("is-open");
     });
   }
-
-  document.querySelectorAll("[data-open-wa]").forEach((pill) => {
-    pill.addEventListener("click", () => {
-      waBox.classList.add("open");
-      waWrap.classList.add("is-open");
-      if (waInput) {
-        waInput.value = pill.getAttribute("data-open-wa");
-        waInput.focus();
-      }
-    });
-  });
 
   document.querySelectorAll(".wa-preset-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
