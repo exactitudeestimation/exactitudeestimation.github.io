@@ -268,8 +268,8 @@ document.addEventListener("DOMContentLoaded", () => {
             <i class="fa-solid fa-xmark"></i>
           </button>
           <div class="offer-eyebrow">YOUR FIRST PROJECT</div>
-          <h2>A clearer start.<br>25% off.</h2>
-          <p>Get 25% off your first project. Email your drawings now and let's discuss the scope.</p>
+          <h2>A clearer start.<br>35% off.</h2>
+          <p>Get 35% off your first project. Email your drawings now and let's discuss the scope.</p>
           <a href="${gmailComposeUrl}" target="_blank" rel="noopener" class="offer-email-link">info@exactitudeestimation.com</a>
           <br>
           <a href="${gmailComposeUrl}" target="_blank" rel="noopener" class="offer-cta-btn">
