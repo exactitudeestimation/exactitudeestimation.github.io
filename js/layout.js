@@ -26,6 +26,11 @@ document.addEventListener("DOMContentLoaded", () => {
     document.title = pageTitles[currentPage];
   }
 
+  if (window.location.pathname.endsWith(".html")) {
+    const cleanPath = window.location.pathname.replace(/\/index\.html$/, "/").replace(/\.html$/, "");
+    window.history.replaceState(null, "", cleanPath);
+  }
+
   let favicon = document.querySelector("link[rel~='icon']");
   if (!favicon) {
     favicon = document.createElement("link");
