@@ -33,17 +33,13 @@ document.addEventListener("DOMContentLoaded", () => {
     favicon.rel = "icon";
     document.head.appendChild(favicon);
   }
-  favicon.href = "assets/exactitude-mark.jpeg";
+  favicon.href = "assets/exactitude-mark.svg";
 
   const headerHTML = `
     <header class="site-header">
       <div class="container navbar">
         <a href="./" class="logo-block" aria-label="Exactitude Estimation Home">
-          <img src="assets/exactitude-mark.jpeg" alt="Exactitude Estimation LLC.">
-          <span class="company-name">
-            <strong>EXACTITUDE</strong>
-            <small>ESTIMATION LLC.</small>
-          </span>
+          <img src="assets/exactitude-logo.svg" alt="Exactitude Estimation LLC." style="height: 44px; width: auto;">
         </a>
 
         <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle Menu">
@@ -114,7 +110,7 @@ document.addEventListener("DOMContentLoaded", () => {
         <div class="footer-grid">
           <div class="footer-brand">
             <a href="./" class="logo-block">
-              <img src="assets/exactitude-mark.jpeg" alt="Exactitude Estimation LLC.">
+              <img src="assets/exactitude-mark.svg" alt="Exactitude Estimation LLC.">
               <span class="company-name">
                 <strong style="color:#FFFFFF;">EXACTITUDE</strong>
                 <small style="color:#94A3B8;">ESTIMATION LLC.</small>
@@ -216,7 +212,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="wa-chat-box" id="waChatBox">
         <div class="wa-chat-header">
           <div class="wa-agent-info">
-            <img src="assets/exactitude-mark.jpeg" alt="Exactitude Estimation Support">
+            <img src="assets/exactitude-mark.svg" alt="Exactitude Estimation Support">
             <div>
               <strong>Exactitude Estimating Desk</strong>
               <span>Chat on WhatsApp</span>
@@ -289,7 +285,6 @@ document.addEventListener("DOMContentLoaded", () => {
     const offerPopup = document.getElementById("offerPopup");
     const offerClose = document.getElementById("offerPopupClose");
 
-    // show the offer once per visit, after the visitor has had time to look around
     let seen = false;
     try { seen = sessionStorage.getItem("offerSeen"); } catch {}
     if (!seen) setTimeout(() => {
